@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Grade de Horários YM</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+body{
+    margin:0;
+    background: linear-gradient(180deg,#2a123f,#5e2b97);
+    font-family:'Press Start 2P', monospace;
+    color:#2a2a2a;
+}
+
+header{
+    text-align:center;
+    padding:14px 10px;
+    background:#4b1c6b;
+    color:#f3d9ff;
+    border-bottom:4px solid #2a0f3f;
+}
+
+header h1{font-size:14px;}
+header p{font-size:8px;}
+
+.table-container{
+    overflow-x:auto;
+}
+
+table{
+    min-width:600px;
+    width:100%;
+    border-collapse:collapse;
+    background:#fff;
+}
+
+th,td{
+    border:2px solid #2a0f3f;
+    padding:10px 6px;
+    font-size:8px;
+    text-align:center;
+}
+
+th{
+    background:#6d3fa9;
+    color:#fff;
+}
+
+.time{
+    background:#e9d5ff;
+    font-weight:bold;
+}
+
+/* tps */
+.fire{background:#f08030;}
+.grass{background:#78c850;}
+.electric{background:#f8d030;}
+.psychic{background:#c77dff;}
+.rock{background:#b8a038;}
+.ghost{background:#705898;}
+.steel{background:#b8b8d0;}
+
+/* vzio */
+.empty{
+    background:#f1eaff;
+    color:#aaa;
+}
+
+.pokemon{
+    display:block;
+    font-size:7px;
+    margin-top:4px;
+}
+
+footer{
+    text-align:center;
+    padding:10px 6px;
+    font-size:7px;
+    background:#2a0f3f;
+    color:#f3d9ff;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>INSTITUTO FEDERAL DE KANTO <br>
+      <strong>YM</strong></h1>
+    <p>Relatório de Turmas • Treinador Pokémon</p>
+</header>
+
+<div class="table-container">
+<table>
+<tr>
+    <th>Horário</th>
+    <th>Seg</th>
+    <th>Ter</th>
+    <th>Qua</th>
+    <th>Qui</th>
+    <th>Sex</th>
+</tr>
+
+<tr>
+<td class="time">07:20 – 08:20</td>
+<td class="fire">Topografia construções e instalações rurais<span class="pokemon">🔥 Fogo</span></td>
+<td class="grass">Agroecologia e gestão ambiental<span class="pokemon">🌿 Planta</span></td>
+<td class="steel">Agricultura II<span class="pokemon">⚙️ Aço</span></td>
+<td class="steel">Agricultura II<span class="pokemon">⚙️ Aço</span></td>
+<td class="rock">Geografia II<span class="pokemon">🪨 Pedra</span></td>
+</tr>
+
+<tr>
+<td class="time">08:20 – 09:20</td>
+<td class="fire">Topografia construções e instalações rurais<span class="pokemon">🔥 Fogo</span></td>
+<td class="electric">Educação Física<span class="pokemon">⚡ Elétrico</span></td>
+<td class="steel">Mecanização Agrícola<span class="pokemon">⚙️ Aço</span></td>
+<td class="steel">Agricultura II<span class="pokemon">⚙️ Aço</span></td>
+<td class="rock">Geografia II<span class="pokemon">🪨 Pedra</span></td>
+</tr>
+
+<tr>
+<td class="time">09:40 – 10:40</td>
+<td class="grass">Paisagismo e jardinagem<span class="pokemon">🌿 Planta</span></td>
+<td class="psychic">Língua Portuguesa e Literatura II<span class="pokemon">🔮 Psíquico</span></td>
+<td class="grass">Projetos Agropecuários<span class="pokemon">🌿 Planta</span></td>
+<td class="grass">Biologia II<span class="pokemon">🌱 Planta</span></td>
+<td class="ghost">Química II<span class="pokemon">☠️ Fantasma</span></td>
+</tr>
+
+<tr>
+<td class="time">10:40 – 11:40</td>
+<td class="empty"></td>
+<td class="psychic">Língua Portuguesa e Literatura II<span class="pokemon">🔮 Psíquico</span></td>
+<td class="electric">Projeto Integrador I<span class="pokemon">⚡ Elétrico</span></td>
+<td class="grass">Biologia II<span class="pokemon">🌱 Planta</span></td>
+<td class="ghost">Química II<span class="pokemon">☠️ Fantasma</span></td>
+</tr>
+
+<tr>
+<td class="time">13:00 – 14:00</td>
+<td class="empty"></td>
+<td class="psychic">Inglês II<span class="pokemon">🔮 Psíquico</span></td>
+<td class="empty"></td>
+<td class="fire">Agroindústria<span class="pokemon">🔥 Fogo</span></td>
+<td class="psychic">História II<span class="pokemon">🔮 Psíquico</span></td>
+</tr>
+
+<tr>
+<td class="time">14:00 – 15:00</td>
+<td class="empty"></td>
+<td class="psychic">Sociologia I<span class="pokemon">🔮 Psíquico</span></td>
+<td class="empty"></td>
+<td class="psychic">Filosofia I<span class="pokemon">🔮 Psíquico</span></td>
+<td class="psychic">História II<span class="pokemon">🔮 Psíquico</span></td>
+</tr>
+
+<tr>
+<td class="time">15:00 – 16:00</td>
+<td class="empty"></td>
+<td class="grass">Zootecnia II<span class="pokemon">🌿 Planta</span></td>
+<td class="empty"></td>
+<td class="electric">Física II<span class="pokemon">⚡ Elétrico</span></td>
+<td class="steel">Matemática II<span class="pokemon">⚙️ Aço</span></td>
+</tr>
+
+<tr>
+<td class="time">16:00 – 17:00</td>
+<td class="empty"></td>
+<td class="grass">Zootecnia II<span class="pokemon">🌿 Planta</span></td>
+<td class="empty"></td>
+<td class="empty"></td>
+<td class="steel">Matemática II<span class="pokemon">⚙️ Aço</span></td>
+</tr>
+
+</table>
+</div>
+
+<footer>
+  <h3>Treine. Estude. Evolua. 
+  <br> © Liga Pokémon Acadêmico YM</h3>
+</footer>
+
+</body>
+</html>
